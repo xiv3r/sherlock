@@ -1,9 +1,8 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+Carbonmade
 Chatujme.cz
 Codolio
 DeviantArt
@@ -15,7 +14,6 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-LiveJournal
 Minecraft
 ObservableHQ
 Odysee
@@ -30,6 +28,7 @@ Shelf
 SlideShare
 Splice
 Spotify
+TikTok
 Trakt
 TryHackMe
 Velomania
@@ -39,11 +38,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
