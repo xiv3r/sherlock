@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -9,7 +10,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
 Hubski
 Instapaper
@@ -21,7 +21,6 @@ Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
@@ -43,3 +42,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
