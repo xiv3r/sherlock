@@ -4,8 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -15,10 +13,12 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,6 +28,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -40,6 +41,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
-threads
