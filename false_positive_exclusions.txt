@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -13,7 +14,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerRank
 Hashnode
 Hubski
 Instapaper
@@ -46,4 +46,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
